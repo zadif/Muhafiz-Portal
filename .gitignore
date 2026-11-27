@@ -30,10 +30,11 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 
 src/main/resources/application.properties
 
 # Ignore IntelliJ IDEA project files
 out/
 gen/
+config.bat
+node_modules
